@@ -1,0 +1,30 @@
+services:
+  web:
+    build: .
+    container_name: restaurant_web
+    ports:
+      - "8080:80"
+    volumes:
+      - ./:/var/www/html
+    depends_on:
+      - db
+    environment:
+      MYSQL_HOST: db
+      MYSQL_DATABASE: formulaire
+      MYSQL_USER: root
+      MYSQL_PASSWORD: Koulikou15!!
+
+  db:
+    image: mysql:8.0
+    container_name: restaurant_db
+    restart: always
+    ports:
+      - "3307:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: Koulikou15!!
+      MYSQL_DATABASE: formulaire
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  db_data: {}

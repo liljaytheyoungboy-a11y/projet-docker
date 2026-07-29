@@ -1,0 +1,139 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fb;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 980px;
+  margin: 40px auto;
+  padding: 28px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin-bottom: 12px;
+  color: #1c3d5a;
+}
+
+h2 {
+  margin-top: 28px;
+  margin-bottom: 14px;
+  color: #26435c;
+}
+
+.grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.card {
+  padding: 22px;
+  background: #f7faff;
+  border: 1px solid #dfe8f3;
+  border-radius: 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #445566;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border: 1px solid #c9d4e3;
+  border-radius: 10px;
+  background: #ffffff;
+  font-size: 15px;
+}
+
+button {
+  display: inline-block;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 14px;
+  background-color: #3366cc;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2a55a1;
+}
+
+.helper {
+  margin-top: 18px;
+  color: #4a5a7c;
+}
+
+.helper a {
+  color: #3366cc;
+  text-decoration: none;
+}
+
+.helper a:hover {
+  text-decoration: underline;
+}
+
+.message {
+  padding: 16px 18px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+}
+
+.message.success {
+  background: #e9f6eb;
+  color: #1b5e20;
+  border: 1px solid #b8e0b0;
+}
+
+.message.error {
+  background: #fdecea;
+  color: #872a2a;
+  border: 1px solid #f3c0be;
+}
+
+.message ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e3e7ee;
+  text-align: left;
+}
+
+th {
+  background-color: #eff4fb;
+  color: #1c3d5a;
+}
+
+tr:hover {
+  background-color: #f7faff;
+}
+
+.note {
+  margin-top: 16px;
+  padding: 14px;
+  background: #eef6ff;
+  border-left: 4px solid #4a90e2;
+  color: #30456e;
+}
